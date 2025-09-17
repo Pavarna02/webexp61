@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Calculator App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Budget Calculator App</h1>
+
+    <label>Enter Amount that you want to Manage</label>
+    <input type="number" id="amount" placeholder="Enter Amount" value="15000">
+
+    <h3>How would you like to divide your money?</h3>
+    <div class="percentages">
+      <div>
+        <label>Room Rent(%)</label>
+        <input type="number" id="room" value="35">
+      </div>
+      <div>
+        <label>Accessories(%)</label>
+        <input type="number" id="accessories" value="15">
+      </div>
+      <div>
+        <label>Emergency(%)</label>
+        <input type="number" id="emergency" value="20">
+      </div>
+      <div>
+        <label>Saving(%)</label>
+        <input type="number" id="saving" value="30">
+      </div>
+    </div>
+
+    <button id="calculate">Evaluate My Money</button>
+
+    <div class="results">
+      <div class="box room">Room Rent<br><span id="roomValue">Rs.0.00</span></div>
+      <div class="box accessories">Accessories<br><span id="accessoriesValue">Rs.0.00</span></div>
+      <div class="box emergency">Emergency<br><span id="emergencyValue">Rs.0.00</span></div>
+      <div class="box saving">Saving<br><span id="savingValue">Rs.0.00</span></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
